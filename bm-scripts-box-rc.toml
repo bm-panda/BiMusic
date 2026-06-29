@@ -1,0 +1,16 @@
+[bmscriptsbox]
+
+[bmscriptsbox.info]
+id = "d1757ae3-702b-44e7-a3ad-f0727b0b45c5"
+name = "BiMusic"
+desc = "B站音乐播放器 — 免费在线播放、下载Bilibili音频歌曲"
+version = "1.0.1"
+icon = './app/resources/logo.png'
+
+[bmscriptsbox.runtime]
+language = "python"
+language_version = ">=3.10"
+entry = "main.py"
+terminal = "never"
+
+
